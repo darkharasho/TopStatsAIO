@@ -121,8 +121,7 @@ versioned files like:
   block-aware downloads and resume partial transfers
 
 Release builds are signed with Azure Artifact Signing (`win.azureSignOptions`
-in `package.json`: account `darkharasho-signing`, profile `public-trust`,
-publisher `Michael Stephens`). Only the tag-triggered release workflow signs:
+in `package.json`: account `darkharasho-signing`, profile `public-trust`). Only the tag-triggered release workflow signs:
 it needs the `AZURE_TENANT_ID`, `AZURE_CLIENT_ID` and `AZURE_CLIENT_SECRET`
 repo secrets and fails if the installer or portable exe isn't validly signed.
 Local builds without `AZURE_CLIENT_SECRET` set come out unsigned.
